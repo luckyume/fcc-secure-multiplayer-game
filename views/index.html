@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Secure Real-Time Multiplayer Game</title>
+    <meta
+      name="description"
+      content="An example for the fCC InfoSec Secure Real-Time Multiplayer Game project"
+    />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="../public/style.css" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Secure Real Time Multiplayer Game</h1>
+    </header>
+    <hr style="margin: 25px" />
+    <div class="container">
+      <canvas
+        ref="game"
+        id="game-window"
+        width="640"
+        height="480"
+      >
+        Your browser does not support the HTML canvas element.
+      </canvas>
+      <section class="how-to-play">
+        <h2>How to play</h2>
+        <p>Move with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or the arrow keys. Your avatar has the white outline.</p>
+        <p>Grab gems to score:</p>
+        <ul>
+          <li><span class="gem gem-1"></span>amber gem: 1 point</li>
+          <li><span class="gem gem-2"></span>green gem: 2 points</li>
+          <li><span class="gem gem-3"></span>red gem: 3 points</li>
+        </ul>
+        <p>Your rank among everyone online is shown at the top right. Open the game in another tab or browser to add more players.</p>
+      </section>
+    </div>
+  </body>
+  <script src="../public/game.mjs" type="module"></script>
+</html>
